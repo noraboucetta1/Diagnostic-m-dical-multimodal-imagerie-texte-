@@ -1,0 +1,11 @@
+# Modèles Deep Learning
+*.pt
+*.pth
+*.h5
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environnements
+venv/
+.env
